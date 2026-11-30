@@ -1,10 +1,11 @@
+import {memo} from "react";
 import { Product } from "./types";
 
 type Props = {
   products: Product[]
 }
 
-export function ProductList({ products }: Props) {
+export const ProductList = memo(({ products }: Props)  => {
   return (
     <ul>
       {products.map((product) => (
@@ -13,3 +14,4 @@ export function ProductList({ products }: Props) {
     </ul>
   );
 }
+)
